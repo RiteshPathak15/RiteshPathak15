@@ -3,7 +3,7 @@
 Welcome to my GitHub profile! 🚀 I'm passionate about **data visualization, web development, and AI**. Currently, I'm exploring various tools and technologies to enhance my skills and contribute to open-source projects.
 
 ## 🔥 About Me
-- 🎓 **Education**: B.Sc in Information Technology at Pillai College of Arts, Commerce, and Science
+- 🎓 **Education**: MCA at D Y Patil Deemed to be University
 - 💻 **Tech Stack**: 
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) 
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat&logo=css3&logoColor=white) 
